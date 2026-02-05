@@ -251,11 +251,11 @@ footer{
     }
     .item1 img{
         max-width: 150px;
-        min-height: 250px;
+        min-height: 260px;
     }
     .item2 img{
-        max-width: 50px;
-        min-height: 250px;
+        max-width: 70px;
+        min-height: 260px;
     }
     .item3 img{
         max-width: 50px;
